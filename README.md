@@ -25,6 +25,7 @@ https://github.com/Gtkall/planescape-sigil-map/releases/latest/download/module.j
 ### Compatibility
 
 - Foundry VTT v13
+- Foundry VTT v14
 
 ## Usage
 
