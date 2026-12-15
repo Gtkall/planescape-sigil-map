@@ -225,11 +225,11 @@ async function createSigilScene(
     });
   }
 
+  const mapSrc = `modules/${MODULE_ID}/artwork/sigil-map.png`;
   await (Scene as any).create({
     name: "Sigil - City of Doors",
-    background: {
-      src: `modules/${MODULE_ID}/artwork/sigil-map.png`,
-    },
+    background: { src: mapSrc },
+    levels: [{ name: "Sigil", background: { src: mapSrc } }],
     width: MAP_WIDTH,
     height: MAP_HEIGHT,
     padding: 0,
