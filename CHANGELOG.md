@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/Gtkall/planescape-sigil-map/compare/v1.1.0...v1.1.1) (2026-12-15)
+
+### Bug Fixes
+
+* update to FourndryVTT v14 ([333c1e4](https://github.com/Gtkall/planescape-sigil-map/commit/333c1e437c012022ad76734d40104cb810f73adb))
+
 ## [1.1.0](https://github.com/Gtkall/planescape-sigil-map/compare/v1.0.0...v1.1.0) (2026-04-07)
 
 ### Features
